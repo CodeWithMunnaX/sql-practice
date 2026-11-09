@@ -1,0 +1,11 @@
+customer_id,customer_name,gender,age,city,state,email,phone,membership,signup_date
+101,Aarav Sharma,Male,28,Delhi,Delhi,aarav.sharma@gmail.com,9810199819,Gold,2022-03-14
+103,Rohan Gupta,Male,22,Pune,Maharashtra,rohan.gupta@gmail.com,9810315657,Basic,2023-01-20
+105,Karan Singh,Male,41,Jaipur,Rajasthan,karan.singh@gmail.com,9810531495,Premium,2020-05-30
+107,Vikram Nair,Male,37,Bengaluru,Karnataka,vikram.nair@gmail.com,9810747333,Silver,2021-08-23
+109,Rahul Yadav,Male,26,Lucknow,Uttar Pradesh,rahul.yadav@gmail.com,9810963171,Basic,2023-06-05
+111,Arjun Kapoor,Male,33,Delhi,Delhi,arjun.kapoor@gmail.com,9811179009,Silver,2021-10-19
+113,Nikhil Das,Male,39,Kolkata,West Bengal,nikhil.das@gmail.com,9811394847,Gold,2022-09-27
+115,Suresh Kulkarni,Male,52,Pune,Maharashtra,suresh.kulkarni@gmail.com,9811510685,Premium,2020-01-25
+116,Neha Chopra,Female,30,Mumbai,Maharashtra,neha.chopra@gmail.com,9811618604,Silver,2021-12-01
+117,Amit Mishra,Male,35,Lucknow,Uttar Pradesh,amit.mishra@gmail.com,9811726523,Gold,2022-04-18
